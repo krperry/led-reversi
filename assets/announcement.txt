@@ -1,0 +1,4 @@
+Welcome to LED Reversi! Trap a line, turn it over, and take the corners. Black
+begins.
+
+Your move!

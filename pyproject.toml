@@ -1,0 +1,20 @@
+[project]
+name = "led-reversi"
+version = "1.0.0"
+description = "Reversi like the sensory board computer of 1980, with 18 levels and other boards, for blind and sighted players"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "accessible-output2",
+    "numpy",
+    "pygame-ce",
+]
+
+[dependency-groups]
+build = [
+    "pyinstaller>=6.22.3",
+]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
