@@ -10,6 +10,8 @@ match.
   buttons in the Help menu. The keyboard works as before.
 - The controller vibrates with what happens in a game. Controller vibration,
   in Settings, turns that off.
+- Minus in the practice How many turn, and in The best end, no longer ends the
+  program. It clears the number, like Delete.
 
 ## 1.0.0, 29 December 2026
 

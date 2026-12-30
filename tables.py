@@ -5,7 +5,7 @@ import pygame
 
 from brain import EXPERT, NOVICE
 from game import Questions, Reversi
-from handheld import COLORS, LUCK, PlayBoard
+from handheld import CLEAR, COLORS, LUCK, PlayBoard
 from players import ACT, OVER
 from rules import BLACK, WHITE
 
@@ -203,7 +203,7 @@ class PlayQuestions(PlayModern):
                 self.say(self.what_to_do())
         elif key in ACT:
             g.reply(self.cursor)
-        elif key == pygame.K_DELETE:
+        elif key in CLEAR:
             self.number = ""
             self.app.play("keys", "unmark")
         else:

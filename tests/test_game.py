@@ -307,3 +307,13 @@ def test_the_words_name_every_piece(app):
                     assert app.game.p.at(square) == side
                     found += 1
         assert found == app.game.p.count(side)
+
+
+@pytest.mark.parametrize("line", ["How many turn", "The best end"])
+@pytest.mark.parametrize("key", [pygame.K_DELETE, pygame.K_MINUS])
+def test_the_answer_can_be_cleared(tmp_path, line, key):
+    app = make_app(tmp_path)
+    app.start_play(line, 7)
+    app.now.game_key(pygame.K_1)
+    app.now.game_key(key)
+    assert app.now.number == "" and app.page == "game"
