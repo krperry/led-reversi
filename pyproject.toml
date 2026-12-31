@@ -1,6 +1,6 @@
 [project]
 name = "led-reversi"
-version = "1.0.0"
+version = "1.1.0"
 description = "Reversi like the sensory board computer of 1980, with 18 levels and other boards, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
