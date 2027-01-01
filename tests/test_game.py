@@ -4,7 +4,7 @@ import random
 
 import pygame
 import pytest
-from helpers import make_app, run_for
+from helpers import heard, make_app, run_for
 
 from brain import EXPERT, NOVICE
 from game import Questions, Reversi
@@ -317,3 +317,33 @@ def test_the_answer_can_be_cleared(tmp_path, line, key):
     app.now.game_key(pygame.K_1)
     app.now.game_key(key)
     assert app.now.number == "" and app.page == "game"
+
+
+def hold(monkeypatch, control: bool) -> None:
+    monkeypatch.setattr(pygame.key, "get_mods",
+                        lambda: pygame.KMOD_LCTRL if control else 0)
+
+
+@pytest.mark.parametrize("line, last", [
+    ("Small board", "6"), ("Reversi for two", "8"), ("Big board", "10")])
+def test_far_jumps(app, monkeypatch, line, last):
+    app.set_option("Game type", "extended")
+    app.start_play(line, 3)
+    side = "abcdefghij"[int(last) - 1]
+
+    def go(key, control=False):
+        hold(monkeypatch, control)
+        app.key(key)
+        return app.spoken[-1].split(",")[0]
+    assert go(pygame.K_HOME) == "a1"
+    assert go(pygame.K_END) == f"a{last}"
+    assert go(pygame.K_HOME, True) == f"{side}1"
+    assert go(pygame.K_END, True) == side + last
+    before = len(heard(app, "edge"))
+    assert go(pygame.K_END, True) == side + last  # it is there already
+    assert len(heard(app, "edge")) == before + 1
+    assert go(pygame.K_LEFT, True) == f"a{last}"
+    assert go(pygame.K_UP, True) == "a1"
+    assert go(pygame.K_RIGHT, True) == f"{side}1"
+    assert go(pygame.K_DOWN, True) == side + last
+    assert go(pygame.K_UP) == f"{side}{int(last) - 1}"

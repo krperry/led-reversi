@@ -45,6 +45,10 @@ light goes on, and the pieces that will turn flash. Enter again presses the
 move down. The computer lights its move in the same way, and you press Enter
 for it. The option Finish a move can do that by itself.
 
+Control with an arrow key goes to the end of the row or column. Home and End go
+to the top left and bottom left corners, and Control with Home and End to the
+top right and bottom right corners.
+
 Delete clears your move before you press it down. U takes moves back, up to
 the start. M shows the move that the computer would make for you.
 
@@ -65,6 +69,9 @@ The monitor is for two people. The machine only watches the rules.
 | Key | What it does |
 |---|---|
 | Arrow keys | Look at the squares |
+| Control with an arrow key | Go to the end of the row or column |
+| Home and End | The top left corner, and the bottom left corner |
+| Control with Home and End | The top right corner, and the bottom right corner |
 | A letter and a number | Go to a square, such as D 3 |
 | Enter or Space | Press this square, or press the move down |
 | Delete | Clear your move before it is pressed down |
@@ -168,6 +175,9 @@ end, seven squares are empty, and one move is the best.
 | Key | What it does |
 |---|---|
 | Arrow keys | Look at the squares |
+| Control with an arrow key | Go to the end of the row or column |
+| Home and End | The top left corner, and the bottom left corner |
+| Control with Home and End | The top right corner, and the bottom right corner |
 | A letter and a number | Go to a square, such as D 3 |
 | Enter or Space | Press this square, or press the move down |
 | Delete | Clear your move before it is pressed down |
@@ -211,7 +221,7 @@ Circle, X is Square and Y is Triangle.
 | Left trigger | Count the pieces. |
 | Right trigger | Show a move for you. |
 | Right stick, left and right | Choose a character. Press the stick to type it. Go to a square, such as D 3. |
-| Right stick, up and down | Choose one of these, and press the stick to do it: Take back; Change sides, or stop the computer's thinking; The next level; Verify the board, then the problem mode. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: The top left corner; The bottom left corner; Take back; Change sides, or stop the computer's thinking; The next level; Verify the board, then the problem mode. |
 
 ### The new games
 
@@ -227,7 +237,7 @@ Circle, X is Square and Y is Triangle.
 | Left trigger | Count the pieces. |
 | Right trigger | All your moves. |
 | Right stick, left and right | Choose a character. Press the stick to type it. Go to a square, such as D 3. In How many turn: your answer. |
-| Right stick, up and down | Choose one of these, and press the stick to do it: Clear your move before it is pressed down; The next move; The last move; What this square would turn; The best moves; All moves of the game. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: The top left corner; The bottom left corner; Clear your move before it is pressed down; The next move; The last move; What this square would turn; The best moves; All moves of the game. |
 
 ### In every game
 
